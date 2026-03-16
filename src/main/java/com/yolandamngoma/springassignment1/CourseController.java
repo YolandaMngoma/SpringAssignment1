@@ -19,11 +19,11 @@ public class CourseController {
                 "<h2>Undergraduate Courses</h2>" +
                 "<table border='1'>" +
                 "<tr><th>Course Name</th><th>Module Code</th><th>NQF Level</th><th>Duration</th></tr>" +
-                "<tr><td>Data Structures</td><td>CSC201</td><td>6</td><td>1 Semester</td></tr>" +
-                "<tr><td>Operating Systems</td><td>CSC202</td><td>6</td><td>1 Semester</td></tr>" +
-                "<tr><td>Database Systems</td><td>CSC203</td><td>6</td><td>1 Semester</td></tr>" +
-                "<tr><td>Software Engineering</td><td>CSC204</td><td>6</td><td>1 Semester</td></tr>" +
-                "<tr><td>Computer Networks</td><td>CSC205</td><td>6</td><td>1 Semester</td></tr>" +
+                "<tr><td>Data Structures</td><td>CSC201</td><td>6</td><td>3 Years</td></tr>" +
+                "<tr><td>Operating Systems</td><td>CSC202</td><td>6</td><td>3 Years</td></tr>" +
+                "<tr><td>Database Systems</td><td>CSC203</td><td>6</td><td>3 Years</td></tr>" +
+                "<tr><td>Software Engineering</td><td>CSC204</td><td>6</td><td>3 Years</td></tr>" +
+                "<tr><td>Computer Networks</td><td>CSC205</td><td>6</td><td>3 Years</td></tr>" +
                 "</table>" +
 
                 "<h2>Honours Courses</h2>" +
