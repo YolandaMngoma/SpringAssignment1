@@ -1,12 +1,37 @@
 package com.yolandamngoma.springassignment1;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
-
+import org.springframework.web.bind.annotation.*;
+import jakarta.validation.Valid;
+import java.util.ArrayList;
+import java.util.List;
 @RestController
 
 public class CourseController {
+    private List<Course> courses = new ArrayList<>();
+
+    @PostMapping("/courses")
+    public Course addCourse(@Valid @RequestBody Course course) {
+        courses.add(course);
+        return course;
+    }
     @GetMapping("/courses")
-    public String getCourses() {
+    public List<Course> getCourses() {
+        return courses;
+    }
+    @PutMapping("/courses/{index}")
+    public Course updateCourse(@PathVariable int index, @RequestBody Course course) {
+        courses.set(index, course);
+        return course;
+    }
+    @DeleteMapping("/courses/{index}")
+    public String deleteCourse(@PathVariable int index) {
+        courses.remove(index);
+        return "Course deleted";
+    }
+
+    @GetMapping("/courses/html")
+    public String getCoursesHtml() {
         return "<html><body>" +
 
                 "<h2>Foundation Courses</h2>" +
